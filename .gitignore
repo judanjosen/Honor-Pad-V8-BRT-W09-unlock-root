@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.img
+*.bin
+*.log
+
+# secrets
+.token*
+*.token
+.env
